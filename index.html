@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>慢行手记 · 个人计划与记录</title>
+  <meta name="description" content="我的年度计划、我的愿景、健康打卡、每日计划与每日日志。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">慢</div>
+          <div>
+            <div class="brand-title" id="brandTitle">慢行手记</div>
+            <div class="brand-sub" id="brandSince">SINCE 2027</div>
+          </div>
+          <div class="brand-tagline" id="brandTagline">记录日常，锚定远方。</div>
+        </div>
+        <div class="header-right">
+          <div class="year-mini">
+            <div class="year-mini-top">
+              <span id="sideYear">2027</span>
+              <span class="mono" id="sideYearPct">0%</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="sideYearBar"></div></div>
+            <div class="year-mini-note" id="sideYearNote">第 1 天 / 365 天</div>
+          </div>
+          <button class="btn btn-sm" id="dataBtn">数据管理</button>
+        </div>
+      </div>
+      <nav class="tabbar" id="nav" aria-label="主导航"></nav>
+    </header>
+
+    <div class="main-wrap">
+      <main id="view" class="view"></main>
+      <footer class="footer">
+        <span id="footerText">慢行手记 · 本地保存，随时可导出</span>
+        <span id="brandMotto">把日子过成可回看的故事</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalRoot" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
